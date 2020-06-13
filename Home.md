@@ -1,18 +1,18 @@
-**Instituto Tecnológico de Costa Rica**
+### Instituto Tecnológico de Costa Rica  
 
 
-**Algoritmos y Estructuras de Datos 2**
-**Área de Ingeniería en Computadores**
+Algoritmos y Estructuras de Datos 2  
+Área de Ingeniería en Computadores  
 
-**Prof. Luis Diego Noguera Mena**
-
-
-**Proyecto 1: VsCode**
+Prof. Luis Diego Noguera Mena  
 
 
-**Adrián José Chacón Campos 2018194775**
-**Gretchell Ochoa Quintero 2016081584**
+#### Proyecto 1: VsCode  
+
+
+Adrián José Chacón Campos 2018194775  
+Gretchell Ochoa Quintero 2016081584  
 
 
 
-**I Semestre, 2020**
+I Semestre, 2020
